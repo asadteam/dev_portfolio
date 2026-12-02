@@ -211,6 +211,44 @@ function details(title, category) {
       ],
     };
   }
+  if (key.includes("taichi") || key.includes("tai chi") || key.includes("tai chai")) {
+    return {
+      title: "Tai Chi – Personalized Fitness & Workout Management Application",
+      meta: "Mobile Application Developer · Android & iOS · Health & Fitness",
+      summary:
+        "Tai Chi is a personalized fitness and workout management application designed to help users maintain a healthy lifestyle through structured exercise routines and daily activity tracking. Workout plans and exercises are dynamically tailored based on users' profile information, fitness goals, and preferences.",
+      sections: [
+        {
+          heading: "Key Features",
+          points: [
+            "Personalized workout plans based on user profile information and fitness goals.",
+            "Scheduled workout routines with different exercise programs.",
+            "Video-guided exercises with instructions and demonstrations.",
+            "Interactive workout sessions with timers and real-time progress tracking.",
+            "Premium workout plans and subscription-based access.",
+            "Guided breathing exercises and breath control.",
+            "Daily water intake tracking and hydration reminders.",
+            "Step counting and estimated calories-burned tracking.",
+            "Google Fit integration for fitness and activity data synchronization.",
+            "Workout history and progress monitoring.",
+          ],
+        },
+        {
+          heading: "My Contributions",
+          points: [
+            "Contributed to mobile application development and feature implementation.",
+            "Worked on personalized workout and exercise scheduling functionality.",
+            "Implemented video-guided workout experiences and session progress tracking.",
+            "Contributed to fitness activity tracking and Google Fit integration.",
+            "Worked on subscription and premium workout plan functionality.",
+            "Implemented breathing exercises, water intake tracking, and other wellness features.",
+            "Collaborated with the development team to improve application usability and functionality.",
+          ],
+        },
+      ],
+      tech: "Android, Kotlin, REST APIs, Google Fit, Video Playback, Fitness Tracking, In-App Purchases, Subscription Management.",
+    };
+  }
   const long = LONG[category] || category;
   return {
     summary: `${title} is a ${long} project, structured with MVVM.`,
