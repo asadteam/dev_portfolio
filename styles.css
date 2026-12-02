@@ -9,3 +9,8 @@ dialog.vc-modal::backdrop{background:#000000b3}
 dialog.vc-modal h3{margin:0 0 8px;font-size:1.25rem}
 dialog.vc-modal ul{margin:12px 0 18px;padding-left:1.1rem}
 dialog.vc-modal .vc-error{color:#ff8a80;margin:6px 0 0;font-size:13px}
+.vc-prose h3{color:var(--white-2);margin:22px 0 10px;font-size:16px;font-weight:600}
+.vc-prose ul{margin:0 0 8px;padding-left:1.15rem;display:grid;gap:8px}
+.vc-prose li{color:var(--gray);line-height:1.6}
+.vc-prose strong{color:var(--white-2);font-weight:600}
+.vc-prose p{margin:0 0 14px}
