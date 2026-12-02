@@ -61,6 +61,40 @@ function details(title, category) {
       linkLabel: "View on Google Play",
     };
   }
+  if (key.includes("auxio") || key.includes("auxo")) {
+    return {
+      title: "Auxo Asset – Enterprise Asset Tracking & Management Application",
+      meta: "Android Developer (Maintenance & Bug Fixing) · Enterprise Asset Management",
+      summary:
+        "Auxo Asset is an enterprise asset tracking and monitoring solution developed by SyntecX Solutions in partnership with Telenor Pakistan. The platform enables organizations to digitally manage, track, verify, and monitor physical assets using mobile-based scanning and centralized management tools.",
+      sections: [
+        {
+          heading: "Key Features",
+          points: [
+            "QR code, barcode, and NFC-based asset identification and tracking.",
+            "Asset verification and location scanning through mobile devices.",
+            "Offline data collection with synchronization when connectivity is restored.",
+            "Asset status monitoring and scan history.",
+            "Complaint and issue reporting.",
+            "OTP-based authentication and secure access.",
+            "Integration with centralized web dashboards and reporting systems.",
+          ],
+        },
+        {
+          heading: "My Contribution",
+          points: [
+            "Worked on maintaining and troubleshooting the Android application.",
+            "Investigated and resolved reported application bugs and functional issues.",
+            "Fixed UI-related issues and improved application stability.",
+            "Assisted in resolving API integration and data synchronization issues.",
+            "Tested application workflows to ensure reliable asset scanning and tracking functionality.",
+            "Supported ongoing maintenance and improvements to the Android application.",
+          ],
+        },
+      ],
+      tech: "Android Development, Java/Kotlin, REST API Integration, QR/Barcode Scanning, NFC, Offline Data Synchronization, Mobile Application Debugging.",
+    };
+  }
   if (key.includes("telenor") || key.includes("smart team")) {
     return {
       title: "Telenor Smart Team (TST) – Field Workforce Management Solution",
