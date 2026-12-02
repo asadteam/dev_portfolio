@@ -321,6 +321,40 @@ function details(title, category) {
       tech: "Flutter, Dart, BLoC, Figma, Responsive UI Development.",
     };
   }
+  if (key.includes("concierge")) {
+    const provider = key.includes("store") || key.includes("provider");
+    return {
+      title: provider ? "La Concierge – Provider App" : "La Concierge – UAE Super App",
+      meta: "Android Application Developer · DXB APPS · Customer App & Service Provider App",
+      summary:
+        "La Concierge is a UAE-based multi-service platform that connects customers with a wide range of on-demand lifestyle and home services. The platform includes a customer-facing super app for discovering and booking services and a dedicated provider application for managing service requests and orders.",
+      sections: [
+        {
+          heading: "My Contributions",
+          points: [
+            "Contributed to the development of both the La Concierge Customer App and Provider App as part of the DXB APPS development team.",
+            "Translated Figma designs into responsive, user-friendly Android interfaces.",
+            "Implemented application screens and UI components based on the provided designs.",
+            "Integrated REST APIs to connect application interfaces with backend services.",
+            "Worked on customer-side and provider-side application workflows.",
+            "Collaborated with the development team to deliver features and maintain application functionality.",
+          ],
+        },
+      ],
+      tech: "Android Development, Figma, REST API Integration.",
+      linksHeading: "Project Links",
+      links: [
+        {
+          href: "https://play.google.com/store/apps/details?id=com.dxb.laconcierge",
+          label: "La Concierge – UAE Super App",
+        },
+        {
+          href: "https://play.google.com/store/apps/details?id=com.leconcierge.provider",
+          label: "La Concierge – Provider App",
+        },
+      ],
+    };
+  }
   const long = LONG[category] || category;
   return {
     summary: `${title} is a ${long} project, structured with MVVM.`,
@@ -387,16 +421,23 @@ function openProject(button) {
   tech.textContent = info.tech ? `Technologies: ${info.tech}` : "";
   tech.hidden = !info.tech;
   const linkWrap = document.getElementById("dialog-link-wrap");
-  const link = document.getElementById("dialog-link");
-  if (info.link) {
-    link.href = info.link;
-    link.textContent = info.linkLabel || info.link;
-    linkWrap.hidden = false;
-  } else {
-    link.removeAttribute("href");
-    link.textContent = "";
-    linkWrap.hidden = true;
+  const links = info.links || (info.link ? [{ href: info.link, label: info.linkLabel || info.link }] : []);
+  linkWrap.replaceChildren();
+  if (links.length && info.linksHeading) {
+    const label = document.createElement("span");
+    label.className = "vc-dialog-link-label";
+    label.textContent = info.linksHeading;
+    linkWrap.append(label);
   }
+  links.forEach((item) => {
+    const anchor = document.createElement("a");
+    anchor.href = item.href;
+    anchor.target = "_blank";
+    anchor.rel = "noreferrer";
+    anchor.textContent = item.label || item.href;
+    linkWrap.append(anchor);
+  });
+  linkWrap.hidden = links.length === 0;
   const dialog = document.getElementById("project-dialog");
   dialog.showModal();
   dialog.querySelector(".vc-modal-body")?.scrollTo(0, 0);

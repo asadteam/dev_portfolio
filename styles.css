@@ -18,8 +18,9 @@ dialog.vc-modal li+li{margin-top:6px}
 .vc-modal-foot{display:flex;justify-content:flex-end;padding:12px 18px 16px;border-top:1px solid var(--jet,#383838);background:var(--eerie-2,#1e1e1f)}
 dialog.vc-modal .vc-dialog-meta{color:var(--gold,#ffdb70);margin:0 0 6px;font-size:12px;font-weight:500;letter-spacing:.03em;text-transform:uppercase}
 dialog.vc-modal .vc-dialog-tech{color:var(--gray,#d6d6d6);margin:14px 0 8px;font-size:14px;line-height:1.55}
-dialog.vc-modal .vc-dialog-link{margin:8px 0 12px}
-dialog.vc-modal .vc-dialog-link a{color:var(--gold,#ffdb70);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+dialog.vc-modal .vc-dialog-link{margin:8px 0 12px;display:grid;gap:8px}
+dialog.vc-modal .vc-dialog-link-label{color:var(--gold,#ffdb70);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+dialog.vc-modal .vc-dialog-link a{color:var(--gold,#ffdb70);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;width:fit-content}
 dialog.vc-modal .vc-error{color:#ff8a80;margin:6px 0 0;font-size:13px}
 .vc-prose h3{color:var(--white-2);margin:22px 0 10px;font-size:16px;font-weight:600}
 .vc-prose ul{margin:0 0 8px;padding-left:1.15rem;display:grid;gap:8px}
