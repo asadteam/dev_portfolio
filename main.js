@@ -289,6 +289,38 @@ function details(title, category) {
       tech: "Android, Kotlin, Firebase Realtime Database, Firebase Cloud Messaging (FCM), REST APIs, Stripe Payment Gateway, Google Places API, Google Maps Services.",
     };
   }
+  if (key.includes("tempsap") || key.includes("tempex")) {
+    return {
+      title: "Tempex – Cooling Management & Service Portal Application",
+      meta: "Flutter Mobile Application Developer · Android & iOS · BLoC",
+      summary:
+        "Tempex is a cooling management and service portal mobile application designed to provide users with a streamlined interface for accessing cooling-related services and managing their interactions through a mobile platform. The application UI was implemented based on the provided Figma designs, focusing on a consistent user experience, maintainable architecture, and structured state management.",
+      sections: [
+        {
+          heading: "Key Development Highlights",
+          points: [
+            "Implemented mobile application interfaces based on Figma UI/UX designs.",
+            "Developed reusable Flutter widgets and responsive layouts.",
+            "Applied BLoC architecture for structured business logic and state management.",
+            "Organized application functionality into maintainable and reusable components.",
+            "Implemented reactive UI updates based on application states and user interactions.",
+            "Focused on clean code, maintainability, and consistent UI behavior across screens.",
+          ],
+        },
+        {
+          heading: "My Contributions",
+          points: [
+            "Developed the mobile application using Flutter and Dart.",
+            "Translated Figma designs into functional mobile interfaces.",
+            "Implemented BLoC architecture for state management.",
+            "Developed reusable UI components and application screens.",
+            "Integrated application functionality with the relevant data and business logic.",
+          ],
+        },
+      ],
+      tech: "Flutter, Dart, BLoC, Figma, Responsive UI Development.",
+    };
+  }
   const long = LONG[category] || category;
   return {
     summary: `${title} is a ${long} project, structured with MVVM.`,
