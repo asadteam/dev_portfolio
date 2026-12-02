@@ -249,6 +249,46 @@ function details(title, category) {
       tech: "Android, Kotlin, REST APIs, Google Fit, Video Playback, Fitness Tracking, In-App Purchases, Subscription Management.",
     };
   }
+  if (key.includes("lokafy") && !key.includes("provider")) {
+    return {
+      title: "Lokafy – Single-Vendor E-Commerce & Shopping Application",
+      meta: "Mobile Application Developer · Android · E-Commerce & Online Shopping",
+      summary:
+        "Lokafy is a single-vendor e-commerce mobile application that provides users with a convenient online shopping experience. Users can explore products across multiple categories, view detailed product information, manage their shopping carts, place orders, and track order progress in real time.",
+      sections: [
+        {
+          heading: "Key Features",
+          points: [
+            "Browse products across multiple categories from a centralized store.",
+            "View detailed product information and pricing.",
+            "Add, update, and remove products from the shopping cart.",
+            "Seamless checkout and order placement.",
+            "Multiple payment options, including Cash on Delivery (COD) and Stripe card payments.",
+            "Google Places integration for selecting delivery addresses and retrieving location details.",
+            "Order history with complete order information.",
+            "Real-time order status updates: Pending, Accepted, Ongoing, and Completed.",
+            "Firebase Realtime Database integration for synchronizing order updates.",
+            "Push notifications for new orders and order status changes.",
+            "Submit ratings and feedback after successful order completion.",
+          ],
+        },
+        {
+          heading: "My Contributions",
+          points: [
+            "Contributed to developing the Android shopping application and its core features.",
+            "Implemented product browsing, category navigation, and shopping cart functionality.",
+            "Integrated checkout workflows with COD and Stripe payment options.",
+            "Integrated Google Places services for delivery address selection.",
+            "Implemented order history and real-time order status tracking.",
+            "Integrated Firebase Realtime Database for live order synchronization.",
+            "Implemented Firebase push notifications to keep users informed about order updates.",
+            "Developed post-order feedback functionality.",
+          ],
+        },
+      ],
+      tech: "Android, Kotlin, Firebase Realtime Database, Firebase Cloud Messaging (FCM), REST APIs, Stripe Payment Gateway, Google Places API, Google Maps Services.",
+    };
+  }
   const long = LONG[category] || category;
   return {
     summary: `${title} is a ${long} project, structured with MVVM.`,
