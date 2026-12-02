@@ -321,6 +321,69 @@ function details(title, category) {
       tech: "Flutter, Dart, BLoC, Figma, Responsive UI Development.",
     };
   }
+  if (key.includes("urbanmop") || key.includes("urban mop")) {
+    const partner = key.includes("store") || key.includes("partner") || key.includes("vendor");
+    if (partner) {
+      return {
+        title: "UrbanMop Partner – Service Provider & Order Management Application",
+        meta: "Mobile Application Developer · DXB APPS · Android",
+        summary:
+          "UrbanMop Partner is the service-provider application connected to the UrbanMop customer platform. It enables service partners and vendors to access and accept customer orders for different home maintenance and cleaning services across the UAE. The application supports providers offering services such as cleaning, pest control, handyman work, AC cleaning, laundry, painting, carpentry, and other maintenance solutions.",
+        sections: [
+          {
+            heading: "My Contributions",
+            points: [
+              "Converted Figma UI designs into functional mobile application screens.",
+              "Developed application interfaces and reusable UI components.",
+              "Integrated backend APIs to connect the application with server-side services.",
+              "Implemented UI functionality in collaboration with the DXB APPS development team.",
+              "Contributed to application improvements and integration work.",
+            ],
+          },
+          {
+            heading: "Key Platform Features",
+            points: [
+              "Access customer service requests and orders.",
+              "Review and accept incoming service orders.",
+              "Support multiple home-service and maintenance categories.",
+              "Connect service providers with customers through the UrbanMop platform.",
+            ],
+          },
+        ],
+        link: "https://play.google.com/store/apps/details?id=com.urbanmop.vendor&hl=en",
+        linkLabel: "View on Google Play",
+      };
+    }
+    return {
+      title: "UrbanMop – On-Demand Home Services Application",
+      meta: "Mobile Application Developer · DXB APPS · Android",
+      summary:
+        "UrbanMop is a UAE-based home-services booking application that connects customers with professional service providers for residential and commercial maintenance needs. The platform offers services including deep cleaning, general cleaning, disinfection, pest control, handyman services, water tank cleaning, AC cleaning, laundry, painting, and carpentry.",
+      sections: [
+        {
+          heading: "My Contributions",
+          points: [
+            "Converted Figma designs into responsive and user-friendly mobile application interfaces.",
+            "Implemented application screens and UI components based on the approved designs.",
+            "Integrated REST APIs to connect application features with backend services.",
+            "Worked with the development team to implement and refine application functionality.",
+            "Supported UI improvements, API integration, and overall application development.",
+          ],
+        },
+        {
+          heading: "Key Platform Features",
+          points: [
+            "Browse and access multiple home-service categories.",
+            "Discover services for residential and commercial properties.",
+            "Book professional home maintenance and cleaning services.",
+            "Access a range of home and business maintenance solutions.",
+          ],
+        },
+      ],
+      link: "https://play.google.com/store/apps/details?id=com.urbanmop&hl=en",
+      linkLabel: "View on Google Play",
+    };
+  }
   if (key.includes("concierge")) {
     const provider = key.includes("store") || key.includes("provider");
     return {
