@@ -26,6 +26,54 @@ function details(title, category) {
       ],
     };
   }
+  if (title === "Pti Rabita app" || title === "PTI Raabta" || title === "PTI Rabita App") {
+    return {
+      title: "PTI Raabta – Political Membership & Engagement Application",
+      meta: "Android Developer · Android",
+      summary:
+        "PTI Raabta is a mobile application developed to connect Pakistan Tehreek-e-Insaf (PTI) members and supporters through a centralized digital platform. The application provides access to party updates, announcements, events, membership registration, and volunteer engagement.",
+      sections: [
+        {
+          heading: "Key Features",
+          points: [
+            "Party news, updates, and official announcements.",
+            "Membership and volunteer registration.",
+            "Event and activity information.",
+            "Push notifications for important updates.",
+            "Centralized communication and member engagement.",
+            "Location-based functionality and personal information management.",
+          ],
+        },
+        {
+          heading: "My Contribution",
+          points: [
+            "Contributed to Android application development and feature implementation.",
+            "Integrated APIs to support dynamic content and application functionality.",
+            "Implemented user interface components and app navigation.",
+            "Worked on notification integration and application functionality.",
+            "Contributed to delivering a reliable mobile experience for a large user base.",
+          ],
+        },
+      ],
+      tech: "Android, Java, Kotlin, REST APIs, Firebase, Push Notifications.",
+      link: "https://play.google.com/store/apps/details?id=com.syntecx.pti",
+      linkLabel: "View on Google Play",
+    };
+  }
+  if (title === "Telenor Smart Team (TST)" || title === "Telenor Smart Team App") {
+    return {
+      title: "Telenor Smart Team (TST) – Field Workforce Management Solution",
+      summary:
+        "Worked on a workforce and field-staff management solution designed to streamline field operations and improve team coordination. The platform supports GPS-based staff tracking, geofencing, attendance management, task assignments, and operational reporting, enabling organizations to monitor and manage field teams efficiently.",
+      points: [
+        "GPS-based staff tracking",
+        "Geofencing",
+        "Attendance management",
+        "Task assignments",
+        "Operational reporting",
+      ],
+    };
+  }
   const long = LONG[category] || category;
   return {
     summary: `${title} is a ${long} project, structured with MVVM.`,
@@ -55,20 +103,53 @@ function show(name) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-function openProject(button) {
-  const title = button.querySelector("h3")?.textContent.trim() || "Project";
-  const category = button.querySelector("p")?.textContent.trim() || "";
-  const info = details(title, category);
-  document.getElementById("dialog-title").textContent = title;
-  document.getElementById("dialog-summary").textContent = info.summary;
-  const list = document.getElementById("dialog-points");
+function fillList(list, points) {
+  const items = points || [];
   list.replaceChildren(
-    ...info.points.map((point) => {
+    ...items.map((point) => {
       const item = document.createElement("li");
       item.textContent = point;
       return item;
     })
   );
+  list.hidden = items.length === 0;
+}
+
+function openProject(button) {
+  const title = button.querySelector("h3")?.textContent.trim() || "Project";
+  const category = button.querySelector("p")?.textContent.trim() || "";
+  const info = details(title, category);
+  document.getElementById("dialog-title").textContent = info.title || title;
+  const meta = document.getElementById("dialog-meta");
+  meta.textContent = info.meta || "";
+  meta.hidden = !info.meta;
+  const summary = document.getElementById("dialog-summary");
+  summary.textContent = info.summary || "";
+  summary.hidden = !info.summary;
+  const sections = document.getElementById("dialog-sections");
+  sections.replaceChildren();
+  (info.sections || []).forEach((section) => {
+    const heading = document.createElement("h4");
+    heading.textContent = section.heading;
+    const list = document.createElement("ul");
+    fillList(list, section.points);
+    sections.append(heading, list);
+  });
+  fillList(document.getElementById("dialog-points"), info.points);
+  const tech = document.getElementById("dialog-tech");
+  tech.textContent = info.tech ? `Technologies: ${info.tech}` : "";
+  tech.hidden = !info.tech;
+  const linkWrap = document.getElementById("dialog-link-wrap");
+  const link = document.getElementById("dialog-link");
+  if (info.link) {
+    link.href = info.link;
+    link.textContent = info.linkLabel || info.link;
+    linkWrap.hidden = false;
+  } else {
+    link.removeAttribute("href");
+    link.textContent = "";
+    linkWrap.hidden = true;
+  }
   document.getElementById("project-dialog").showModal();
 }
 
