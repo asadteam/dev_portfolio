@@ -152,6 +152,45 @@ function details(title, category) {
       tech: "Kotlin, Native Android, MVVM, Clean Architecture, Hilt, Firebase Realtime Database, REST APIs, Google AdMob, QR Code Scanning, Video Streaming.",
     };
   }
+  if (key.includes("kabamax") || key.includes("kabamex")) {
+    return {
+      title: "Kabamex – Logistics, Shipment Management & Marketplace Platform",
+      meta: "Mobile Application Developer (Kotlin Multiplatform) · Android & iOS · Team Project",
+      summary:
+        "Kabamex is a multi-role logistics and marketplace application designed to simplify shipment management, cargo operations, transportation, warehouse coordination, and product discovery through a unified mobile platform. The application provides dedicated experiences for Merchants, Cargo Branches, Transporters, Warehouses, and Customers, allowing each user type to manage its operations through role-based functionality.",
+      sections: [
+        {
+          heading: "Key Features",
+          points: [
+            "Multi-role authentication and role-based application workflows.",
+            "Shipment creation, management, and delivery tracking.",
+            "Merchant product catalogue with variants, stock, and pricing.",
+            "Cargo branch shipment acceptance, rejection, and delivery assignment.",
+            "Transporter delivery management and shipment status updates.",
+            "Warehouse receiving, package verification, and inventory scanning.",
+            "QR code generation and scanning for package identification and verification.",
+            "Item-level shipment tracking and delivery progress.",
+            "Customer marketplace with product search, favourites, and merchant contact.",
+            "Push notifications for shipment and delivery status updates.",
+            "Multiple authentication options, including OTP, email, and social sign-in.",
+          ],
+        },
+        {
+          heading: "My Contributions",
+          points: [
+            "Worked as a Kotlin Multiplatform Mobile Developer as part of the development team.",
+            "Contributed to implementing and maintaining cross-platform mobile application features.",
+            "Worked on role-based functionality and mobile application workflows.",
+            "Contributed to shipment management and tracking features.",
+            "Assisted with API integration and backend-driven data handling.",
+            "Worked on mobile UI implementation and functional improvements.",
+            "Collaborated with team members to deliver a consistent mobile experience across supported platforms.",
+          ],
+        },
+      ],
+      tech: "Kotlin, Kotlin Multiplatform (KMP), Compose Multiplatform, Android, iOS, REST APIs, QR Code Scanning, Mobile Authentication, Push Notifications.",
+    };
+  }
   if (key.includes("telenor") || key.includes("smart team")) {
     return {
       title: "Telenor Smart Team (TST) – Field Workforce Management Solution",
