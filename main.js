@@ -26,7 +26,8 @@ function details(title, category) {
       ],
     };
   }
-  if (title === "Pti Rabita app" || title === "PTI Raabta" || title === "PTI Rabita App") {
+  const key = title.toLowerCase();
+  if (key.includes("rabita") || key.includes("raabta")) {
     return {
       title: "PTI Raabta – Political Membership & Engagement Application",
       meta: "Android Developer · Android",
@@ -60,17 +61,23 @@ function details(title, category) {
       linkLabel: "View on Google Play",
     };
   }
-  if (title === "Telenor Smart Team (TST)" || title === "Telenor Smart Team App") {
+  if (key.includes("telenor") || key.includes("smart team")) {
     return {
       title: "Telenor Smart Team (TST) – Field Workforce Management Solution",
+      meta: "Native Android · Field workforce",
       summary:
         "Worked on a workforce and field-staff management solution designed to streamline field operations and improve team coordination. The platform supports GPS-based staff tracking, geofencing, attendance management, task assignments, and operational reporting, enabling organizations to monitor and manage field teams efficiently.",
-      points: [
-        "GPS-based staff tracking",
-        "Geofencing",
-        "Attendance management",
-        "Task assignments",
-        "Operational reporting",
+      sections: [
+        {
+          heading: "What the platform supports",
+          points: [
+            "GPS-based staff tracking",
+            "Geofencing",
+            "Attendance management",
+            "Task assignments",
+            "Operational reporting",
+          ],
+        },
       ],
     };
   }
@@ -150,8 +157,14 @@ function openProject(button) {
     link.textContent = "";
     linkWrap.hidden = true;
   }
-  document.getElementById("project-dialog").showModal();
+  const dialog = document.getElementById("project-dialog");
+  dialog.showModal();
+  dialog.querySelector(".vc-modal-body")?.scrollTo(0, 0);
 }
+
+document.getElementById("dialog-close")?.addEventListener("click", () => {
+  document.getElementById("project-dialog")?.close();
+});
 
 function applyPortfolioFilter() {
   const article = document.getElementById("section-root");
