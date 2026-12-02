@@ -14,19 +14,38 @@ const LONG = {
 const navButtons = [...document.querySelectorAll(".vc-nav-link")];
 
 function details(title, category) {
-  if (title === "iRent App") {
+  const key = title.toLowerCase();
+  if (key.includes("irent")) {
     return {
+      title: "iRent – Property Rental & Accommodation Application",
+      meta: "Native Android Developer · MVVM",
       summary:
-        "Native Android app for houses, flats, and hostels available to rent. The UI follows MVVM.",
-      points: [
-        "Native Android",
-        "MVVM architecture",
-        "Rental listings for houses, flats, and hostels",
-        "AI used while building the project",
+        "iRent is a native Android application designed to simplify property rentals by connecting tenants with available houses, flats, and hostels through a user-friendly mobile platform. It helps users explore rental listings and find suitable accommodation based on their needs.",
+      sections: [
+        {
+          heading: "Key Features",
+          points: [
+            "Browse houses, apartments, flats, and hostel listings.",
+            "View property details, images, and rental information.",
+            "Explore available accommodation options.",
+            "User-friendly navigation and rental discovery experience.",
+            "AI-assisted development to improve implementation efficiency.",
+          ],
+        },
+        {
+          heading: "My Contributions",
+          points: [
+            "Developed the native Android application.",
+            "Implemented MVVM architecture for structured and maintainable code.",
+            "Designed and developed application UI and navigation.",
+            "Implemented property listing and accommodation browsing functionality.",
+            "Used AI-powered development tools to assist with coding and problem-solving.",
+          ],
+        },
       ],
+      tech: "Kotlin, Native Android, MVVM Architecture, Android SDK, AI-Assisted Development.",
     };
   }
-  const key = title.toLowerCase();
   if (key.includes("rabita") || key.includes("raabta")) {
     return {
       title: "PTI Raabta – Political Membership & Engagement Application",
