@@ -95,6 +95,44 @@ function details(title, category) {
       tech: "Android Development, Java/Kotlin, REST API Integration, QR/Barcode Scanning, NFC, Offline Data Synchronization, Mobile Application Debugging.",
     };
   }
+  if (key.includes("lucky spinner") || key.includes("luckyspinner")) {
+    return {
+      title: "Lucky Spinner – Real-Time Contest & Rewards Application",
+      meta: "Native Android Developer · MVVM + Clean Architecture",
+      summary:
+        "Lucky Spinner is a real-time contest and rewards application where users can join live contests, earn points by watching advertisements, participate in timed rounds, and compete for prizes.",
+      sections: [
+        {
+          heading: "Key Features",
+          points: [
+            "User authentication and registration with 20 initial reward points.",
+            "Dynamic contest listings and scheduling managed through the admin panel.",
+            "Contest participation using reward points, direct joining, or QR code scanning.",
+            "Reward points earned through Google AdMob rewarded ads and timed promotional video/image advertisements.",
+            "Live video streaming with shareable QR codes for inviting other participants.",
+            "Real-time contest rounds with 30-second countdowns and Red/Blue color selection.",
+            "Live round results, score tracking, and final winner announcements.",
+            "Automatic contest and round progression based on backend configurations.",
+            "Real-time updates through Firebase Realtime Database and REST APIs.",
+          ],
+        },
+        {
+          heading: "My Contributions",
+          points: [
+            "Developed the native Android application using Kotlin.",
+            "Implemented MVVM with Clean Architecture for maintainable and scalable code.",
+            "Integrated Hilt for dependency injection.",
+            "Integrated Firebase Realtime Database for live contest updates, round progress, and results.",
+            "Integrated REST APIs for authentication, points management, contest participation, and backend-driven configurations.",
+            "Implemented QR code generation and scanning, countdown timers, and contest workflows.",
+            "Integrated Google AdMob rewarded ads and dynamic advertisement display.",
+            "Implemented real-time UI updates and contest result handling.",
+          ],
+        },
+      ],
+      tech: "Kotlin, Native Android, MVVM, Clean Architecture, Hilt, Firebase Realtime Database, REST APIs, Google AdMob, QR Code Scanning, Video Streaming.",
+    };
+  }
   if (key.includes("telenor") || key.includes("smart team")) {
     return {
       title: "Telenor Smart Team (TST) – Field Workforce Management Solution",
