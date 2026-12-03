@@ -572,7 +572,7 @@ document.querySelector(".vc-content").addEventListener("click", (event) => {
     show("Portfolio");
     return;
   }
-  if (label === "Start a conversation" || label === "Contact") {
+  if (label === "Start a conversation" || label === "Contact" || label === "Hire Me") {
     show("Contact");
     return;
   }

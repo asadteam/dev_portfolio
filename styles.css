@@ -27,3 +27,11 @@ dialog.vc-modal .vc-error{color:#ff8a80;margin:6px 0 0;font-size:13px}
 .vc-prose li{color:var(--gray);line-height:1.6}
 .vc-prose strong{color:var(--white-2);font-weight:600}
 .vc-prose p{margin:0 0 14px}
+.vc-cta{margin:4px 0 22px;padding:18px;border:1px solid var(--jet,#383838);border-radius:16px;background:var(--bg-gradient-yellow-2)}
+.vc-cta h3{margin:0 0 14px;color:var(--white-2,#fafafa);font-size:20px;font-weight:600;line-height:1.3}
+.vc-cta .vc-actions{margin:0}
+.vc-cta .vc-send,.vc-cta-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:14px;font-size:14px;font-weight:600;text-decoration:none}
+.vc-cta .vc-send{background:var(--gold,#ffdb70);color:#171717;border:0;cursor:pointer}
+.vc-cta .vc-send:hover,.vc-cta .vc-send:focus-visible{background:#ffe7a3}
+.vc-cta-link{border:1px solid var(--jet,#383838);background:var(--onyx,#2b2b2c);color:var(--white-2,#fafafa)}
+.vc-cta-link:hover,.vc-cta-link:focus-visible{border-color:var(--gold,#ffdb70);color:var(--gold,#ffdb70)}
